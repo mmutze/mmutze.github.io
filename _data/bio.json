@@ -60,28 +60,24 @@
       "startDate": "2022",
       "endDate": "2026",
       "summary": "",
-      "highlights": [ ]
+      "highlights": [
+        "Sales & Upselling",
+        "Customer Satisfaction"
+      ]
     }
   ],
   "volunteer": [
     {
-      "organization": "",
+      "organization": "Pops Orchestra",
       "website": "",
-      "position": "",
-      "startDate": "",
-      "endDate": "",
+      "position": "Violinist",
+      "startDate": "2023",
+      "endDate": "2026",
       "summary": "",
       "highlights": []
     },
   ],
-  "awards": [
-    {
-      "title": ,
-      "date": ,
-      "awarder": ,
-      "summary": 
-    }
-  ],
+  
   "references": [
     {
       "name": "Available upon request"
