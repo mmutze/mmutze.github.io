@@ -49,7 +49,7 @@
       "endDate": "2026",
       "summary": "",
       "highlights": [
-        "Assisting teaching String classes",
+        "Assisting in teaching String classes",
         "Assisting in management of music library & instrument inventory/maintenance"
       ]
     },
@@ -60,10 +60,7 @@
       "startDate": "2022",
       "endDate": "2026",
       "summary": "",
-      "highlights": [
-        "",
-        ""
-      ]
+      "highlights": [ ]
     }
   ],
   "volunteer": [
@@ -74,37 +71,15 @@
       "startDate": "",
       "endDate": "",
       "summary": "",
-      "highlights": [
-        "",
-        ""
-      ]
+      "highlights": []
     },
-    {
-      "organization": "",
-      "website": "",
-      "position": "",
-      "startDate": "",
-      "endDate": "",
-      "summary": "",
-      "highlights": [
-        "",
-        "",
-        ""
-      ]
-    }
   ],
   "awards": [
     {
-      "title": "",
-      "date": "",
-      "awarder": "",
-      "summary": ""
-    },
-    {
-      "title": "",
-      "date": "",
-      "awarder": "",
-      "summary": ""
+      "title": ,
+      "date": ,
+      "awarder": ,
+      "summary": 
     }
   ],
   "references": [
