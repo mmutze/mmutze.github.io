@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/micromouse/micromouse-square.jpg
+image: img/bowzbops-square.png
 title: "Bowz Bops"
 date: 2026-12-12
 published: true
