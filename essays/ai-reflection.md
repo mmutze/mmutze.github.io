@@ -9,11 +9,14 @@ labels:
   - Reflection
   - AI
 ---
-<img width="200px" class="rounded float-start pe-4" src="../img/robot-computer.jpg">
+
+<img width="200px" class="rounded float-start pe-4" src="../img/robot-computer.png">
 
 
+## AI and Education
 
-<img width="200px" class="rounded float-start pe-4" src="../img/ai-essay-pic.jpg">
+
+<img width="200px" class="rounded float-start pe-4" src="../img/ai-essay-pic.png">
 
 
 
