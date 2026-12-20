@@ -7,48 +7,45 @@ date: 2026-12-16
 published: true
 labels:
   - Software Engineering
+  - Reflection
+  - Learning
 ---
 
-<img width="200px" class="rounded float-start pe-4" src="../img/difficulty/degree_difficulty.jpg">
+<img width="200px" class="rounded float-start pe-4" src="../img/software-reflection.png">
 
-*Difficulty: a thing that is hard to accomplish, deal with, or understand.*
+Software engineering has taught me many things that can be applied to other areas of life. The hours spent at the computer have impacted the hours spent away from the computer.
 
-One of my friends asked the question earlier last week -- why is it so hard to be an officer for the student branch? Why is so hard compared to working at my on-campus job? This question came after he struggled a little with bookkeeping for the student organization.
+##  Development Environments
 
-Now I gave him the standard answer - being an officer of an organization requires that you manage your time between school and work. There isn't anyone telling you what to do. It's the answer any good mentor would give, and is mostly true.
+In this course, I got to truly learn about development environments.
+A good chunk of my learning came from using an integrated development environment called VS Code. The complexity of our projects this semester allowed me to practice what it is like to set up VS Code for every project. The setup included installing the proper extensions, configuring the right settings, and installing various dependencies. It was all new to me. Although it initially stressed me out a little, I became more comfortable with the setup, and I felt the progress.
 
-But the more I though about it, the more I wondered to myself...damn that's a really great question; it's one that deserves some more thought. Most people I think stop at the answer I gave previously - he obviously isn't managing his time properly.
+Then, I started really taking advantage of things like the Chrome Developer Tools. Using them alongside other tools, especially VS Code, was a game changer. At some point, I must've realised our development environment is more than a code editor, it is our whole toolbox. 
 
-Here's what I think: the difficult things will always be difficult.
+In previous courses, projects were very simple. A whole project could easily be completed by simply opening a code editor and typing away in a single file, or a few at most. The only setup required for those projects was selecting the file type.
+Learning how to properly se up the development environment before each project is something valuable that can be carried far beyond web development.
 
-## In the context of programming
+## Everyone has standards
 
-In the context of programming, this has always been true. The difficult problems have always been different, although changes in technology can change the landscape quite a bit. "Business" type applications are the things that come to mind for me. Those types of applications are usually coupled in some way with people ... and people are awfully hard to deal with!
+The importance of coding standards has been emphasized since ICS 111, one of the first prerequisite courses in computer science. Although previous instructors were quite strict about coding standards, this semester allowed me to think about things other than coding standards.
+I agree that coding standards are extremely important. Beyond developing web applications, programs should all have some sort of coding standard. For collaboration or maintenance, having readable, properly documented code will help.
 
-Consider that one of the most popular content management systems is also considered the most horrible - Wordpress. But really, is there anything that fills that need? If it was so easy in the first place, where is the solution? Where's the magic CMS that is designed well enough that everyone hops on the boat to use it?
+When actively working on a project, you have an idea of where everything is. You work on it so much that navigating it is just second nature. It's kind of like having a room that feels organized to yourself, but in reality, anyone else would find it messy. The second someone else steps into your program&mdash;or your room&mdash;they will have no idea where anything is. The time it takes to search for something could be cut down greatly with coding standards that allow for easy visual evaluation. It's a way to share part of your thought process out loud.
 
-Some things are just difficult - building applications that humans use is hard, and will probably be hard for at least the near future.
+The other importance of having coding standards is that any collaborators on your project will code to the same standard. This is beneficial for navigating and overseeing large projects.
 
-## In the context of engineering
+This topic in particular is something that relates to programming as a whole. This semester, I appreciated that coding standards were highlighted as important, yet, they weren't made to be the thing we should worry about most. As long as ESLint didn't show red squiggly lines, life continued as normal.
 
-Ever hear people ragging on engineering companies for delivering late and way over budget? Well, some engineering jobs are really difficult, especially if the requirements and funding are undulating underneath you. Because of the nature of the problem, sometimes engineering firms require large amounts of engineers and workers, inviting further problems and delays.
 
-The Honolulu Rail project at home has become this sort of poster child of failure, budget overrun and overall incompetence in Hawaii. Well, working though regulatory boards and fiscal procedures in Hawaii seems like it's a mind bogglingly difficult job to do. Granted, there might be some fishy stuff going on, but I refuse to believe that everyone is involved for nefarious reasons.
+<img width="200px" class="rounded float-start pe-4" src="../img/software-artsy.png">
 
-The problem of creating an unprecedented public transportation backbone on an island is difficult! I'm not sure we would have done it right, even if the best people were involved.
+## User Interface Frameworks
 
-## In the context of relationships
+Not only was it fun to work with UI Frameworks, but it also provided a valuable learning experience. Beyond web applications, there are many other types of applications. Many programs require a user interface. For users' sake, I believe that the visual appeal and ease of interaction are very important. Learning how to use Bootstrap, for example, was very helpful and made me imagine the endless possibilities.
 
-So in the end, we realize that all engineering and programming is there for a reason - to serve human needs. Maybe that's why those things are difficult, because they both involve humans and are for humans.
+After this course, I plan to experiment with mobile applications. Since this area of an application is so important, I looked into what pre-built UI frameworks are available for mobile applications. I found that for Apple iOS applications (typically programmed in Swift), there are options such as SwiftUI. Although SwiftUI is not the same as Bootstrap, the two seem to share underlying principles. 
 
-Relationships, regardless if they're romantic or not take work. Humans are fickle creatures and relationships can come and go with the wind. To properly maintain something over time requires work. Family takes work. Marriage takes work. We live to figure out what works and what doesn't and hope that as we move forward we're improving.
+That seems to be the common theme here. It isn't about the specific development environments, coding standards, or UI frameworks. The more important takeaway is the principles that lie beneath all of the topics we covered. When taking a step back, it is easy to see how the concepts learned in this class can be applied to many things outside of web application development.
 
-Relationships have always been difficult, and by nature will continue to be so.
 
-## Okay!
-
-So back to the original premise; why is being one of the club officers so difficult?
-
-And the final answer - it's supposed to be difficult, and it's supposed to challenge you, just like everything else that humans do that is difficult: programming, engineering, engaging in relationships, pondering the universe, etc.
-
-Ultimately the question you should really ask yourself if something if particularly difficult is then "is it worth it"? That is something that is context specific and only you can answer yourself.
+*Note: AI was used solely for grammar and spelling checks in this essay*
